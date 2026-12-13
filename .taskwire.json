@@ -1,8 +1,10 @@
 {
-  "provider": "clickup",
-  "workspaceId": "90151243095",
-  "folderId": "1200990000005594",
-  "defaultListId": "1200990000009086",
+  "provider": "spoolwire",
+  "account": "spoolwire",
+  "url": "https://spoolwire.withered-union-a8ec.workers.dev",
+  "workspaceId": "wyd7m5bmvnys3",
+  "projectId": "pjqkymf5bdnts",
+  "defaultListId": "lbvtgk4tq4y2v",
   "conventions": {
     "language": "Italiano"
   }
